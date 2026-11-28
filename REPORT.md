@@ -50,9 +50,3 @@ Building the expanded EduTrack app helped me connect several Android topics into
 The course workspace was the most meaningful addition because it connects learning activity to measurable completion. Learners can write and edit notes, attach a video or other file from Android's document picker, open that resource with a compatible app, and mark it complete. The animated progress bar and daily/weekly summaries make the effect of those actions visible immediately. During emulator testing I checked registration, login, logout, note creation, completion, persistence, and successful app startup after migration. I also corrected build and UI integration issues revealed by those tests.
 
 There are worthwhile future improvements. This implementation keeps accounts on one device and does not verify email addresses or sync data to a server, so it is intended as a local coursework app rather than a production identity service. A later version could add encrypted credential storage, password reset, cloud backup, in-app video playback, calendar/date pickers, and automated UI tests. I would also run a broader device/API compatibility matrix before release. Overall, this project strengthened my understanding of Room relationships, validation, Compose state, and the value of testing a user's complete path through an app.
-
-## Demo and submission items to complete
-- Record a 10–15 minute Android Studio demonstration and add a publicly accessible video URL to the submitted report.
-- Fill in student name and ID on the cover page.
-- Upload the project ZIP to the required cloud storage and add its share link to the final report appendix.
-- Build the PDF report after inserting the required student and public demo details.
