@@ -1,0 +1,19 @@
+# Gradle and Kotlin build state
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio and local SDK configuration
+.idea/
+*.iml
+local.properties
+
+# Local signing material and generated packages
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Operating-system files
+.DS_Store
+Thumbs.db
